@@ -1,23 +1,32 @@
-# anushka-portfolio
+# Anushka Pawar: portfolio
 
-Static portfolio site — no build step, no dependencies. Just HTML + CSS.
+One-page static site (HTML, CSS, a little JavaScript). No build step.
 
-## Deploy on GitHub Pages (5 minutes)
+## Files
 
-1. Create a new repo named `<your-github-username>.github.io` (this makes the site live at that exact URL) — or any repo name if you prefer a `/repo-name` path.
-2. Upload all files in this folder to the repo root (drag-and-drop on github.com works fine).
-3. Repo → **Settings → Pages** → Source: `Deploy from a branch` → Branch: `main`, folder `/ (root)` → Save.
-4. Wait ~1 minute. Site is live at `https://<username>.github.io`.
+- `index.html`: the whole site. Sections: About, Experience, Research papers, Selected projects, Writing, Extracurriculars, Contact.
+- `style.css`, `script.js`: styling and the small bits of interaction (hero scene graph, experience filter, section links).
+- `about.html`, `experience.html`, `research.html`, `writing.html`, `beyond.html`, `contact.html`: old page addresses. Each one redirects to its section on `index.html`, so links you already sent still work.
+- `assets/figures/*.svg`: one diagram per published paper, plus Locus.
 
-## Before going live — fill in the TODOs
+## Section links
 
-Search the files for `TODO`:
-- GitHub / LinkedIn / Google Scholar URLs (footer of every page + contact page)
-- Links to your two published articles (`writing.html`)
-- Your three recent favorite books (`beyond.html`)
+Every section has its own link: `/#about`, `/#experience`, `/#research`, `/#projects`, `/#writing`, `/#extracurriculars`, `/#contact`. Hover a section title and click `#` to copy its link.
 
-## Structure
+## Photos (drop these in `assets/`)
 
-- `index.html` — home (hero + directory)
-- `about.html` · `research.html` · `experience.html` · `writing.html` · `beyond.html` · `contact.html`
-- `style.css` — all styling; palette + fonts defined in `:root` at the top
+- `anushka.jpg`: portrait, about 4:5 (for example 800 x 1000). Shown in the hero. Until it exists, the page shows your initials.
+- `volleyball.jpg`: you playing volleyball. Portrait works best (4:5, for example 800 x 1000). Shown as a tilted print in Extracurriculars.
+- `artwork.jpg`: a photo of your artwork, same 4:5 shape.
+
+If either photo is missing, its print is hidden and the text stays.
+
+Unpublished work (for example the long-video paper) stays off the site until it's public.
+
+## Swapping in a paper's real figure
+
+Each paper row in `index.html` shows `assets/figures/<name>.svg`. Replace the file, or change the `src` to your own PNG or SVG, for example `assets/figures/tidier.png`. The current SVGs are simple redraws of each idea.
+
+## Deploy
+
+Push to the `main` branch of `Anushka1431.github.io`. GitHub Pages serves it at https://anushka1431.github.io.

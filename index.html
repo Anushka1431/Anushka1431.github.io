@@ -3,117 +3,395 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Anushka Pawar — Computer Vision Researcher</title>
-  <meta name="description" content="Anushka Pawar — computer vision researcher working on video generation, knowledge-infused multimodal models, and things that make machines see.">
+  <title>Anushka Pawar · Computer vision researcher</title>
+  <meta name="description" content="Anushka Pawar works on long video generation, safe text-to-image generation and neurosymbolic world models. Research scholar at IAIRO, research intern at AIISC.">
+  <meta property="og:title" content="Anushka Pawar">
+  <meta property="og:description" content="Computer vision researcher: video generation, safe image generation, world models.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..700;1,9..144,400..700&family=IBM+Plex+Mono:wght@400;600&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
+  <a class="skip" href="#about">Skip to content</a>
 
-  <!-- ============ HERO (dark) ============ -->
-  <section class="dark pond">
-    <!-- floating pond dots: the palette itself, drifting -->
-    <span class="pond-dot" style="width:14px;height:14px;background:#D3968C;top:22%;right:12%;animation-delay:0s"></span>
-    <span class="pond-dot" style="width:9px;height:9px;background:#839958;top:38%;right:22%;animation-delay:-4s"></span>
-    <span class="pond-dot" style="width:20px;height:20px;background:#105666;top:60%;right:9%;animation-delay:-8s"></span>
-    <span class="pond-dot" style="width:7px;height:7px;background:#F7F4D5;top:70%;right:26%;animation-delay:-2s;opacity:.5"></span>
-    <span class="pond-dot" style="width:11px;height:11px;background:#D3968C;top:82%;right:16%;animation-delay:-11s;opacity:.6"></span>
+  <header class="bar">
+    <div class="bar-inner">
+      <a class="mark" href="#top" aria-label="Back to top">Anushka Pawar</a>
+      <nav aria-label="Sections">
+        <ul>
+          <li><a href="#about">About</a></li>
+          <li><a href="#experience">Experience</a></li>
+          <li><a href="#research">Research papers</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#writing">Writing</a></li>
+          <li><a href="#extracurriculars">Extracurriculars</a></li>
+          <li><a href="#contact" class="pill">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+    <div class="progress" aria-hidden="true"><span id="progress"></span></div>
+  </header>
 
-    <nav class="nav" aria-label="Main">
-      <a class="wordmark" href="index.html" aria-current="page">Anushka Pawar</a>
-      <ul>
-        <li><a href="about.html">About</a></li>
-        <li><a href="research.html">Research</a></li>
-        <li><a href="experience.html">Experience</a></li>
-        <li><a href="writing.html">Writing</a></li>
-        <li><a href="beyond.html">Beyond the Lab</a></li>
-        <li><a href="contact.html">Say Hello</a></li>
+  <main id="top">
+
+    <!-- ================= HERO ================= -->
+    <section class="hero wrap">
+      <div class="hero-copy">
+        <div class="id">
+          <div class="portrait">
+            <span class="initials" aria-hidden="true">AP</span>
+            <img src="assets/anushka.jpg" alt="Portrait of Anushka Pawar" width="400" height="500" onerror="this.remove()">
+          </div>
+          <h1>Anushka Pawar</h1>
+        </div>
+        <p class="statement">I’m a computer vision researcher. I work on video generation, safer image generation, and world models.</p>
+        <p class="sub">I’m a research scholar at the Indian AI Research Organization (IAIRO) and a research intern at the AI Institute, University of South Carolina. I finished my B.Tech in Computer Science at Manipal University Jaipur in 2026.</p>
+        <ul class="links">
+          <li><a href="mailto:anushkappawar08@gmail.com">Email</a></li>
+          <li><a href="https://scholar.google.com/citations?user=NY5LiD0AAAAJ&amp;hl=en" target="_blank" rel="noopener">Google Scholar</a></li>
+          <li><a href="https://github.com/Anushka1431" target="_blank" rel="noopener">GitHub</a></li>
+          <li><a href="https://www.linkedin.com/in/anushka1431" target="_blank" rel="noopener">LinkedIn</a></li>
+        </ul>
+      </div>
+
+      <figure class="graph" aria-labelledby="graph-cap">
+        <svg id="graph" viewBox="0 0 460 430" role="img" aria-label="A scene graph of my research areas. A dashed camera frame slides across it. Nodes outside the frame fade but never disappear.">
+          <g id="edges" stroke="var(--slate)" stroke-width="1"></g>
+          <rect id="frame" x="10" y="20" width="220" height="390" rx="8" class="frame"/>
+          <g id="nodes"></g>
+        </svg>
+        <figcaption id="graph-cap">A map of my work. Click a node to filter my experience.</figcaption>
+      </figure>
+    </section>
+
+    <!-- ================= ABOUT ================= -->
+    <section class="section wrap" id="about" aria-labelledby="about-h">
+      <div class="head">
+        <h2 id="about-h">About</h2>
+        <a class="permalink" href="#about" data-copy aria-label="Copy link to About">#</a>
+      </div>
+      <div class="about">
+        <div class="prose">
+          <p class="lead">I work on spatial intelligence in video generation, mainly on how autoregressive models can keep a structured memory of a scene as they generate.</p>
+          <p>I also work on safer text-to-image generation and on world models that combine neural perception with symbolic reasoning, and I enjoy building vision-based applications. At IAIRO I also help turn research into AI products. I work with Dr. Amit Sheth at IAIRO and the AI Institute, University of South Carolina.</p>
+        </div>
+        <dl class="facts">
+          <div><dt>Education</dt><dd>B.Tech, Computer Science and Engineering<br>Manipal University Jaipur, 2022 to 2026</dd></div>
+          <div><dt>CGPA</dt><dd>9.38 / 10</dd></div>
+          <div><dt>Interests</dt><dd>Video generation, knowledge graphs, neurosymbolic AI, vision-language models</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <!-- ================= EXPERIENCE ================= -->
+    <section class="section wrap" id="experience" aria-labelledby="exp-h">
+      <div class="head">
+        <h2 id="exp-h">Experience</h2>
+        <a class="permalink" href="#experience" data-copy aria-label="Copy link to Experience">#</a>
+      </div>
+      <p class="intro">Four research groups and two internships where I built things people actually used. Pick a theme to see which roles it touches.</p>
+
+      <div class="filters" role="group" aria-label="Filter experience by theme">
+        <button type="button" class="chip is-on" data-filter="all" aria-pressed="true">Everything</button>
+        <button type="button" class="chip" data-filter="video" aria-pressed="false">Video generation</button>
+        <button type="button" class="chip" data-filter="safety" aria-pressed="false">Safe generation</button>
+        <button type="button" class="chip" data-filter="worlds" aria-pressed="false">World models</button>
+        <button type="button" class="chip" data-filter="earth" aria-pressed="false">Climate and optimization</button>
+        <button type="button" class="chip" data-filter="product" aria-pressed="false">Products</button>
+      </div>
+
+      <div class="timeline" id="timeline">
+
+        <article class="role" data-tags="video worlds product">
+          <div class="when"><time>Feb 2026 to now</time><span>GIFT City, India</span></div>
+          <div class="what">
+            <h3>Research Scholar</h3>
+            <p class="org"><a href="https://www.iairo.ai/" target="_blank" rel="noopener">Indian AI Research Organization (IAIRO)</a></p>
+            <ul>
+              <li><strong>Long video generation.</strong> I’m working on keeping generated videos coherent over longer rollouts.</li>
+              <li><strong>Neurosymbolic world model.</strong> I’m building an architecture that couples neural perception with symbolic reasoning to constrain the latent space. I co-authored the position paper that introduces the idea.</li>
+              <li><strong>SAMVIT.</strong> I’m building the product demo for IAIRO’s industrial AI platform for pharma, manufacturing and cybersecurity.</li>
+              <li><strong>Also.</strong> I’m studying how structured domain knowledge helps vision-language models catch video anomalies defined by context or rules, and I’m designing a Personal Care Unit for Type 2 diabetes around longitudinal patient data.</li>
+            </ul>
+            <p class="meta">Mentored by Abhishek Sharma (Google DeepMind) and Dr. Amit Sheth</p>
+          </div>
+        </article>
+
+        <article class="role" data-tags="safety worlds">
+          <div class="when"><time>Sep 2025 to now</time><span>Remote</span></div>
+          <div class="what">
+            <h3>Research Intern</h3>
+            <p class="org"><a href="https://aiisc.ai/" target="_blank" rel="noopener">AI Institute, University of South Carolina (AIISC)</a></p>
+            <ul>
+              <li><strong>Safe text-to-image generation.</strong> I lead work on safety alignment and hate mitigation in SDXL using a dynamic multimodal knowledge graph. I built TIDIER, which cut toxicity by up to 64% across four benchmarks, and the HALO interactive demo.</li>
+              <li><strong>Where knowledge should enter.</strong> I co-authored a four-layer framework (surface, trajectory, latent, parametric) for putting knowledge into multimodal iterative generative models. It cut knowledge-violating outputs by 70.97% on two frozen diffusion backbones across 25K prompts.</li>
+            </ul>
+            <p class="meta">Mentored by Renjith Prasad and Dr. Amit Sheth</p>
+          </div>
+        </article>
+
+        <article class="role" data-tags="earth">
+          <div class="when"><time>Sep 2025 to Jan 2026</time><span>Braunschweig, Germany</span></div>
+          <div class="what">
+            <h3>Student Researcher</h3>
+            <p class="org"><a href="https://www.tu-braunschweig.de/en/" target="_blank" rel="noopener">Technische Universität Braunschweig</a></p>
+            <ul>
+              <li>I was one of 10 students picked for the DAAD and Erasmus+ Indo-German Challenge. I had never worked with optimization, solvers or supply chains, so I learned fast and led my team’s model in Python and Gurobi. It maps the trade-off between cost and emissions for circular solar-panel supply chains across Germany and India. The paper is accepted at CIRP LCE 2027.</li>
+            </ul>
+            <p class="meta"><a href="https://www.linkedin.com/feed/update/urn:li:activity:7417238375449001984/" target="_blank" rel="noopener">My LinkedIn post about the program</a></p>
+          </div>
+        </article>
+
+        <article class="role" data-tags="product">
+          <div class="when"><time>May to Jul 2025</time><span>Pune, India</span></div>
+          <div class="what">
+            <h3>Data Science Intern</h3>
+            <p class="org"><a href="https://elastic.run/" target="_blank" rel="noopener">ElasticRun</a></p>
+            <ul>
+              <li>The VP asked for a multilingual, agentic sales-pitch analytics system for post-call intelligence, and I built it in two months. I demoed it to about 100 engineers.</li>
+              <li>I designed the multi-agent orchestration, memory caching and vector retrieval with FastMCP, ChromaDB, LLaMA 3.1, Azure OpenAI and Sarvam AI.</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="role" data-tags="earth">
+          <div class="when"><time>Dec 2024 to Jul 2025</time><span>Jaipur, India</span></div>
+          <div class="what">
+            <h3>Undergraduate Researcher</h3>
+            <p class="org"><a href="https://jaipur.manipal.edu/" target="_blank" rel="noopener">Manipal University Jaipur</a></p>
+            <ul>
+              <li>I built a ConvLSTM-based U-Net on five years of MODIS and Sentinel-2 imagery in Google Earth Engine to forecast Delhi’s land surface temperature at 100 m resolution. RMSE was 1.6274 °C over 2024. I’m the first author on the IEEE InGARSS 2025 paper.</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="role" data-tags="product">
+          <div class="when"><time>Jul to Aug 2024</time><span>Pune, India</span></div>
+          <div class="what">
+            <h3>Software Development Intern</h3>
+            <p class="org"><a href="https://3more-tech.com/" target="_blank" rel="noopener">3MORE Technologies</a></p>
+            <ul>
+              <li>I implemented JWT authentication and role-based access control with LoopBack 4 for RTT, a UK restaurant booking system. I had to learn LoopBack in a week.</li>
+            </ul>
+          </div>
+        </article>
+
+      </div>
+
+    </section>
+
+    <!-- ================= RESEARCH ================= -->
+    <section class="section wrap" id="research" aria-labelledby="res-h">
+      <div class="head">
+        <h2 id="res-h">Research papers</h2>
+        <a class="permalink" href="#research" data-copy aria-label="Copy link to Research papers">#</a>
+      </div>
+      <p class="intro">Each paper has its main idea drawn next to it. The full list is on <a href="https://scholar.google.com/citations?user=NY5LiD0AAAAJ&amp;hl=en" target="_blank" rel="noopener">Google Scholar</a>.</p>
+
+      <ol class="papers">
+        <li>
+          <figure class="fig"><a href="assets/figures/halo-demo.jpg" target="_blank" rel="noopener" aria-label="Open the figure full size"><img src="assets/figures/halo-demo.jpg" alt="Screenshot of the HALO demo: a knowledge graph with controls to step through how it was built"></a></figure>
+          <div class="paper">
+            <p class="venue"><span class="status ok">Accepted</span> AAAI 2027, Demo Track</p>
+            <h3>HALO: An Interactive Living Ontology for Safer Text-to-Image Generation</h3>
+            <p>An interactive demo of the knowledge graph that sits behind our safe-generation work. I’m a co-first author.</p>
+            <p class="btns"><a href="https://drive.google.com/file/d/1cMQfTEilYbOIG3nmYGf4mXh2r-n1EDZy/view?usp=sharing" target="_blank" rel="noopener">Demo</a></p>
+          </div>
+        </li>
+        <li>
+          <figure class="fig"><a href="assets/figures/tidier-mmkg.png" target="_blank" rel="noopener" aria-label="Open the figure full size"><img src="assets/figures/tidier-mmkg.png" alt="The multimodal knowledge graph behind TIDIER: seed construction, the living graph core and two-space expansion"></a></figure>
+          <div class="paper">
+            <p class="venue"><span class="status wait">Under review</span> Preprint</p>
+            <h3>Text-to-Image Alignment via Knowledge-Infused Hate Detection, InterprEtation, and Repair (TIDIER)</h3>
+            <p>Instead of filtering unsafe images after they’re made, TIDIER rewinds the diffusion trajectory mid-generation and steers away from unsafe regions using a multimodal knowledge graph. Toxicity dropped by up to 64% across four benchmarks. I’m a co-first author.</p>
+            <p class="btns"><a href="https://arxiv.org/abs/2611.35485" target="_blank" rel="noopener">arXiv</a></p>
+          </div>
+        </li>
+        <li>
+          <figure class="fig"><a href="assets/figures/neurosymbolic.png" target="_blank" rel="noopener" aria-label="Open the figure full size"><img src="assets/figures/neurosymbolic.png" alt="Uplift and downlift: a perceptual world model and an environment knowledge graph linked in a loop"></a></figure>
+          <div class="paper">
+            <p class="venue"><span class="status ok">Accepted</span> ACM AI Leadership Summit 2026, Atlanta</p>
+            <h3>One Size Does Not Fit All: Revisiting World Models and Neurosymbolic AI</h3>
+            <p>A position paper arguing that a realistic world model can’t be purely probabilistic. It needs a two-way loop between neural perception and symbolic reasoning. I’m a co-author.</p>
+            <p class="btns"><a href="https://dl.acm.org/doi/pdf/10.1145/3806096.3844836" target="_blank" rel="noopener">ACM Digital Library</a></p>
+          </div>
+        </li>
+        <li>
+          <figure class="fig"><a href="assets/figures/knowledge-layers.png" target="_blank" rel="noopener" aria-label="Open the figure full size"><img src="assets/figures/knowledge-layers.png" alt="Where knowledge can enter an iterative generative model: surface, trajectory, latent and parametric"></a></figure>
+          <div class="paper">
+            <p class="venue"><span class="status ok">Published</span> CVPR 2026 KnowledgeMR Workshop, IEEE Intelligent Systems</p>
+            <h3>Where Should Knowledge Enter? A Layered Framework for Knowledge Infusion in Multimodal Iterative Generative Models</h3>
+            <p>Everyone agrees knowledge helps generation, but few ask where to put it. We propose four places and test them on two frozen diffusion backbones. Knowledge-violating outputs fell by 70.97%. I’m a co-author.</p>
+            <p class="btns"><a href="https://ieeexplore.ieee.org/document/11721448/" target="_blank" rel="noopener">IEEE Xplore</a></p>
+          </div>
+        </li>
+        <li>
+          <figure class="fig"><img src="assets/figures/pv-recycling.svg" alt="A Pareto frontier of cost against emissions" width="480" height="300"></figure>
+          <div class="paper">
+            <p class="venue"><span class="status ok">Accepted</span> 34th CIRP Conference on Life Cycle Engineering (LCE 2027)</p>
+            <h3>When Does PV Recycling Pay Off? Cost–Emission Frontiers for Circular Supply Chain Design in Germany and India</h3>
+            <p>A multi-objective optimization model of solar-panel recycling supply chains. It maps where lower cost and lower emissions pull against each other. I’m a co-author.</p>
+          </div>
+        </li>
+        <li>
+          <figure class="fig"><a href="assets/figures/urban-heat.png" target="_blank" rel="noopener" aria-label="Open the figure full size"><img src="assets/figures/urban-heat.png" alt="Pipeline for land surface temperature prediction: satellite data, pre-processing, U-Net models, evaluation"></a></figure>
+          <div class="paper">
+            <p class="venue"><span class="status ok">Published</span> IEEE InGARSS 2025</p>
+            <h3>U-Net-Based Prediction of Urban Heat Islands Using Multi-Sensor Satellite Data</h3>
+            <p>Forecasting Delhi’s land surface temperature at 100 m from MODIS and Sentinel-2 imagery. This was my first paper, and I’m the first author.</p>
+            <p class="btns"><a href="https://ieeexplore.ieee.org/abstract/document/11583780" target="_blank" rel="noopener">IEEE Xplore</a></p>
+          </div>
+        </li>
+      </ol>
+    </section>
+
+    <!-- ================= PROJECTS ================= -->
+    <section class="section wrap" id="projects" aria-labelledby="proj-h">
+      <div class="head">
+        <h2 id="proj-h">Selected projects</h2>
+        <a class="permalink" href="#projects" data-copy aria-label="Copy link to Selected projects">#</a>
+      </div>
+
+      
+        
+
+        <article class="locus">
+          <figure class="fig">
+            <img src="assets/figures/locus.svg" alt="Locus pipeline: camera, perception models, 3D world memory, alert" width="480" height="300">
+          </figure>
+          <div class="locus-copy">
+            <p class="kicker">Oct 2026</p>
+            <h4>Locus: spatial memory for blind navigation</h4>
+            <p>A camera only sees what is in front of it. Locus keeps remembering the rest. I chained four Meta models (Muse Spark, SAM 3.1, EdgeTAM and SeamlessM4T) into a pipeline with a persistent 3D world-memory graph, so it keeps tracking objects after they leave the camera’s view.</p>
+            <p>I designed the alert policy around time to collision and closest approach, and I checked it against real walking data.</p>
+            <p class="btns"><a href="https://github.com/madhurthareja/MetaLocus" target="_blank" rel="noopener">Code on GitHub</a></p>
+          </div>
+        </article>
+
+        <div class="proj-grid">
+          <article>
+            <h4>Urban heat island prediction</h4>
+            <p class="stack">Python, PyTorch, Rasterio, Google Earth Engine</p>
+            <p>I wanted city planners to see which patterns of urbanization drive extreme heat in Delhi. I cleaned and aligned MODIS and Sentinel-2 data, then built custom spatio-temporal U-Nets to forecast temperature from satellite images.</p>
+            <p class="btns"><a href="https://ieeexplore.ieee.org/abstract/document/11583780" target="_blank" rel="noopener">Paper</a></p>
+          </article>
+          <article>
+            <h4>FairFace bias audit</h4>
+            <p class="stack">Python, PyTorch, FaceNet, OpenCV</p>
+            <p>I trained ResNet-50 and FaceNet-based race classifiers on the FairFace dataset and compared accuracy across skin tones. I wanted to question the model, not just improve its accuracy.</p>
+            <p class="btns"><a href="https://github.com/Anushka1431/FairFace" target="_blank" rel="noopener">Code on GitHub</a></p>
+          </article>
+        </div>
+    </section>
+
+    <!-- ================= WRITING ================= -->
+    <section class="section wrap" id="writing" aria-labelledby="wr-h">
+      <div class="head">
+        <h2 id="wr-h">Writing</h2>
+        <a class="permalink" href="#writing" data-copy aria-label="Copy link to Writing">#</a>
+      </div>
+      <p class="intro">I ran the editorial desk at my university’s IEEE branch, and I kept writing after I left.</p>
+      <ul class="writing">
+        <li>
+          <a href="https://medium.com/@ieeemuj/natures-masterclass-engineering-solutions-driven-by-biomimicry-4733bdc959e8" target="_blank" rel="noopener">
+            <span class="w-title">Nature’s Masterclass: Engineering Solutions Driven by Biomimicry</span>
+            <span class="w-desc">What termite mounds, kingfisher beaks and lotus leaves have already figured out about problems we’re still solving.</span>
+            <span class="w-where">Medium, IEEE Tech Club MUJ</span>
+          </a>
+        </li>
+        <li>
+          <a href="https://medium.com/@ieeemuj/github-copilot-coding-at-the-speed-of-thought-00fb410fd0b1" target="_blank" rel="noopener">
+            <span class="w-title">GitHub Copilot: Coding at the Speed of Thought</span>
+            <span class="w-desc">What AI pair programming changes about how we write software, and what it doesn’t.</span>
+            <span class="w-where">Medium, IEEE Tech Club MUJ</span>
+          </a>
+        </li>
+        <li>
+          <a href="https://www.linkedin.com/newsletters/align-with-iairo-7456981725294804992/" target="_blank" rel="noopener">
+            <span class="w-title">Align with IAIRO</span>
+            <span class="w-desc">IAIRO’s newsletter on AI research, generative models and what’s worth paying attention to. I contribute to it.</span>
+            <span class="w-where">LinkedIn newsletter</span>
+          </a>
+        </li>
       </ul>
-    </nav>
+    </section>
 
-    <div class="band" style="padding-top:clamp(3rem,8vw,6rem)">
-      <div class="band-inner">
-        <span class="eyebrow">Computer Vision · Video Generation · India → the world</span>
-        <h1 class="display">I teach machines <em>to see</em> —<br>and lately, <em>to imagine</em>.</h1>
-        <p class="lede" style="margin-top:1.8rem">
-          I'm Anushka — a final-year CS undergrad and computer vision researcher.
-          By day I work on diffusion-based video generation and knowledge-infused
-          multimodal models. The rest of the time I write, read, and captain a
-          volleyball team.
-        </p>
-        <a class="btn" href="about.html">Start with the story</a>
+    <!-- ================= EXTRACURRICULARS ================= -->
+    <section class="section wrap fun" id="extracurriculars" aria-labelledby="ex-h">
+      <div class="head">
+        <h2 id="ex-h">Extracurriculars</h2>
+        <a class="permalink" href="#extracurriculars" data-copy aria-label="Copy link to Extracurriculars">#</a>
       </div>
-    </div>
-  </section>
+      <p class="intro fun-intro">The fun side of me. When I’m not in a lab, I’m usually on a volleyball court, holding a paintbrush, or editing someone’s article.</p>
 
-  <!-- ============ CURRENTLY (light) ============ -->
-  <section class="light band">
-    <div class="band-inner two-col">
+      <div class="duo">
+        <article class="feature tilt-l">
+          <figure class="polaroid">
+            <img src="assets/volleyball.jpg" alt="Anushka playing volleyball" onerror="this.closest('.feature').classList.add('no-photo'); this.remove()">
+            <figcaption>Match gear</figcaption>
+          </figure>
+          <div class="fun-copy">
+            <h3>Volleyball captain</h3>
+            <p class="meta">Manipal University women’s team, Dec 2023 to Dec 2025</p>
+            <ul class="score" aria-label="Volleyball highlights">
+              <li><strong>18</strong><span>captain, the youngest</span></li>
+            </ul>
+            <p>I led the team for two years.</p>
+          </div>
+        </article>
+
+        <article class="feature tilt-r">
+          <figure class="polaroid">
+            <img src="assets/artwork.jpg" alt="A painting by Anushka" onerror="this.closest('.feature').classList.add('no-photo'); this.remove()">
+            <figcaption>My painting</figcaption>
+          </figure>
+          <div class="fun-copy">
+            <h3>Painting and drawing</h3>
+            <p class="meta">2015 to 2019</p>
+            <ul class="score" aria-label="Art highlights">
+              <li><strong>3</strong><span>years, Gold Medal, Earth Matters Art Competition</span></li>
+              <li><strong>A</strong><span>grade in the drawing exams</span></li>
+            </ul>
+            <p>I love creating new things. My favourite part is the whole process: imagining something in my head, making it real, and showing it to people.</p>
+          </div>
+        </article>
+      </div>
+
+      <div class="editor">
+        <h3>Editor-in-chief energy</h3>
+        <p><strong>Head of Editorial, IEEE Tech Club MUJ</strong> (Feb 2023 to Apr 2024). I led a ten-person editorial team inside a 66-member club, kept content moving across every team and wrote technical articles of my own.</p>
+      </div>
+
+      <h3 class="sub-h">Important achievements</h3>
+      <ul class="honors">
+        <li><time>2025</time><span><strong>Erasmus+ (KA171) and DAAD full scholarship.</strong> One of 10 students chosen by the Dean for a funded research stay at TU Braunschweig.</span></li>
+        <li><time>2025</time><span><strong>HPAIR Asia Conference.</strong> Delegate, Harvard College Project for Asian and International Relations.</span></li>
+        <li><time>2023 to 2026</time><span><strong>Dean’s List Award for Academic Excellence</strong> four years running.</span></li>
+        <li><time>2018</time><span><strong>Infosys Springboard Catch Them Young.</strong> One of the top 40 students in Pune.</span></li>
+        <li><time>2018</time><span><strong>Maharashtra State Board Scholarship.</strong> Qualified in the top 11% statewide.</span></li>
+      </ul>
+    </section>
+
+  </main>
+
+  <!-- ================= CONTACT ================= -->
+  <footer class="contact" id="contact">
+    <div class="wrap contact-inner">
       <div>
-        <span class="eyebrow">Currently</span>
-        <p style="max-width:38em">
-          Research intern at <strong>IAIRO</strong>, improving temporal consistency in
-          diffusion-based video generation · researcher at <strong>AIISC</strong> under
-          Dr.&nbsp;Amit&nbsp;Sheth, working on knowledge-infused safety for text-to-image
-          models
-        </p>
+        <h2>Let’s talk</h2>
+        <p>I enjoy talking about vision-based projects and applications, but I’m open to a conversation on almost any research topic, whether it is a collaboration, a question about my work, or an idea you would like to discuss.</p>
+        <a class="email" href="mailto:anushkappawar08@gmail.com">anushkappawar08@gmail.com</a>
       </div>
-      <p class="aside-note">
-        Three papers so far — CVPR 2026 workshop, InGARSS 2025, and one under
-        review at NeurIPS 2026.
-      </p>
-    </div>
-  </section>
-
-  <!-- ============ DIRECTORY ============ -->
-  <nav aria-label="Site directory">
-    <ul class="dir">
-      <li><a href="about.html">
-        <span class="num">01</span>
-        <span class="name">About</span>
-        <span class="blurb">The person behind.</span>
-      </a></li>
-      <li><a href="research.html">
-        <span class="num">02</span>
-        <span class="name">Research</span>
-        <span class="blurb">Papers, labs, and problems I can't put down.</span>
-      </a></li>
-      <li><a href="experience.html">
-        <span class="num">03</span>
-        <span class="name">Experience</span>
-        <span class="blurb">Where I've built things that shipped.</span>
-      </a></li>
-      <li><a href="writing.html">
-        <span class="num">04</span>
-        <span class="name">Writing</span>
-        <span class="blurb">Essays on engineering, nature, and code.</span>
-      </a></li>
-      <li><a href="beyond.html">
-        <span class="num">05</span>
-        <span class="name">Beyond the Lab</span>
-        <span class="blurb">Volleyball, Germany, bookshelves, small victories.</span>
-      </a></li>
-      <li><a href="contact.html">
-        <span class="num">06</span>
-        <span class="name">Say Hello</span>
-        <span class="blurb">Coffee chats and collaborations welcome.</span>
-      </a></li>
-    </ul>
-  </nav>
-
-  <!-- ============ FOOTER ============ -->
-    <footer class="footer">
-    <div class="footer-inner">
-      <span class="sig">Made with curiosity, from A.</span>
-      <ul>
-        <li><a href="mailto:anushkappawar08@gmail.com">Email</a></li>
+      <ul class="links">
+        <li><a href="https://scholar.google.com/citations?user=NY5LiD0AAAAJ&amp;hl=en" target="_blank" rel="noopener">Google Scholar</a></li>
         <li><a href="https://github.com/Anushka1431" target="_blank" rel="noopener">GitHub</a></li>
-        <li><a href="https://www.linkedin.com/in/anushka1431/" target="_blank" rel="noopener">LinkedIn</a></li>
+        <li><a href="https://www.linkedin.com/in/anushka1431" target="_blank" rel="noopener">LinkedIn</a></li>
       </ul>
     </div>
   </footer>
 
+  <div class="toast" id="toast" role="status" aria-live="polite">Link copied</div>
+  <script src="script.js"></script>
 </body>
 </html>
