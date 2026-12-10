@@ -185,19 +185,20 @@ ul, ol { padding: 0; list-style: none; }
 .role.project .what h3 { font-size: 1.5rem; }
 
 /* papers */
-.papers li { display: grid; grid-template-columns: minmax(0, 27rem) minmax(0, 1fr); gap: clamp(1.2rem, 4vw, 3rem); padding-block: 2rem; border-top: 1px solid var(--line); align-items: center; }
+.papers li { display: grid; grid-template-columns: minmax(0, 15rem) minmax(0, 1fr); gap: clamp(1.2rem, 4vw, 2.5rem); padding-block: 1.8rem; border-top: 1px solid var(--line); align-items: start; }
 .papers li:first-child { border-top: 0; padding-top: 0.4rem; }
 .fig { margin: 0; }
 .fig a { display: block; cursor: zoom-in; }
-.fig img { display: block; width: 100%; height: auto; border-radius: 10px; border: 1px solid var(--line); background: #f4f6f9; }
-.venue { display: flex; flex-wrap: wrap; align-items: center; gap: 0.3rem 0.8rem; font-size: 0.92rem; color: var(--muted); margin-bottom: 0.6rem; }
-.status { display: inline-flex; align-items: center; gap: 0.45rem; color: var(--ink); font-weight: 500; }
-.status::before { content: ""; width: 7px; height: 7px; border-radius: 50%; background: var(--line-strong); }
-.status.ok::before { background: var(--ok); }
-.status.wait::before { background: var(--wait); }
-.status.prep::before { background: var(--slate); }
-.paper h3 { font-family: var(--serif); font-weight: 400; font-size: 1.55rem; line-height: 1.2; max-width: 30em; }
-.paper p:not(.venue):not(.btns) { color: var(--muted); max-width: 40em; margin-top: 0.6rem; }
+.fig img { display: block; width: 100%; height: auto; border-radius: 8px; border: 1px solid var(--line); background: #f4f6f9; }
+.papers .fig img { aspect-ratio: 4 / 3; object-fit: contain; }
+.paper h3 { font-family: var(--sans); font-weight: 600; font-size: 1.2rem; line-height: 1.3; max-width: 34em; }
+.paper .authors { margin-top: 0.35rem; color: var(--ink); max-width: 38em; }
+.paper .authors u { text-decoration-color: var(--slate); text-underline-offset: 0.2em; }
+.paper .authors sup { font-size: 0.7em; }
+.paper .eq { font-size: 0.82rem; color: var(--muted); margin-left: 0.4rem; }
+.venue { font-style: italic; color: var(--muted); margin-top: 0.2rem; }
+.paper .btns { margin-top: 0.9rem; }
+.paper .btns a { text-transform: uppercase; letter-spacing: 0.05em; font-size: 0.8rem; font-weight: 500; padding: 0.4rem 1.1rem; border: 1.5px solid var(--navy); }
 .btns { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-top: 0.9rem; }
 .btns a { font-size: 0.9rem; font-weight: 500; text-decoration: none; padding: 0.3rem 0.85rem; border: 1px solid var(--line-strong); border-radius: 999px; color: var(--ink); transition: background .15s, color .15s, border-color .15s; }
 .btns a:hover { background: var(--navy); border-color: var(--navy); color: #fff; }
