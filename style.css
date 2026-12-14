@@ -1,5 +1,11 @@
+@font-face { font-family: "Charis SIL"; font-style: normal; font-weight: 400; font-display: swap; src: url("assets/fonts/charis-sil-latin-400-normal.woff2") format("woff2"); }
+@font-face { font-family: "Charis SIL"; font-style: italic; font-weight: 400; font-display: swap; src: url("assets/fonts/charis-sil-latin-400-italic.woff2") format("woff2"); }
+@font-face { font-family: "Charis SIL"; font-style: normal; font-weight: 700; font-display: swap; src: url("assets/fonts/charis-sil-latin-700-normal.woff2") format("woff2"); }
+@font-face { font-family: "Charis SIL"; font-style: italic; font-weight: 700; font-display: swap; src: url("assets/fonts/charis-sil-latin-700-italic.woff2") format("woff2"); }
+@font-face { font-family: "Poppins"; font-style: normal; font-weight: 400; font-display: swap; src: url("assets/fonts/poppins-latin-400-normal.woff2") format("woff2"); }
+@font-face { font-family: "Poppins"; font-style: normal; font-weight: 500; font-display: swap; src: url("assets/fonts/poppins-latin-500-normal.woff2") format("woff2"); }
 /* Anushka Pawar: single-page portfolio.
-   White page, a navy, slate, tan, coffee and wine palette, serif display + clean sans. */
+   White page, a navy, slate, tan, coffee and wine palette. Charter for reading, Poppins for headings. */
 
 :root {
   --bg: #ffffff;
@@ -18,8 +24,9 @@
   --ok: #25344f;
   --wait: #6f4d38;
 
-  --serif: "Instrument Serif", "Iowan Old Style", Georgia, serif;
-  --sans: "DM Sans", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  --serif: Charter, "Bitstream Charter", "Charis SIL", "Iowan Old Style", Georgia, serif;
+  --sans: Charter, "Bitstream Charter", "Charis SIL", "Iowan Old Style", Georgia, serif;
+  --head: "Poppins", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
 
   --w: 1080px;
   --pad: clamp(1.25rem, 5vw, 3rem);
@@ -304,3 +311,85 @@ section > .sub-h { margin: 3.5rem 0 0; }
   html { scroll-behavior: auto; }
   *, *::before, *::after { transition: none !important; animation: none !important; }
 }
+
+/* ---- Charter body + Poppins headings ---- */
+body { font-size: 1.04rem; line-height: 1.6; }
+h1, .head h2, .contact h2, .what h3, .locus h4, .proj-grid h4, .fun-copy h3, .editor h3, .sub-h, .w-title, .paper h3, .mark, .bar nav a, .chip, .btns a, .pill {
+  font-family: var(--head);
+}
+h1 { font-weight: 600; letter-spacing: -0.02em; }
+.head h2, .contact h2 { font-weight: 600; font-size: clamp(1.9rem, 3.8vw, 2.6rem); line-height: 1.1; letter-spacing: -0.02em; }
+.what h3, .locus h4, .proj-grid h4, .fun-copy h3, .editor h3, .sub-h, .w-title, .paper h3 { font-weight: 500; letter-spacing: -0.01em; }
+.locus h4 { font-size: clamp(1.4rem, 2.4vw, 1.8rem); }
+.fun-copy h3 { font-size: clamp(1.4rem, 2.6vw, 1.9rem); }
+.sub-h { font-size: 1.5rem; }
+.mark { font-size: 1.05rem; font-weight: 600; }
+.bar nav a, .chip { font-size: 0.86rem; font-weight: 500; }
+.btns a, .paper .btns a { font-weight: 500; }
+.email { font-family: var(--head); font-weight: 500; font-size: clamp(1.2rem, 2.6vw, 1.7rem); }
+.hero h1 { font-family: var(--head); font-weight: 600; font-size: clamp(2.2rem, 4.6vw, 3.4rem); line-height: 1.05; letter-spacing: -0.025em; }
+.statement { font-size: clamp(1.3rem, 2.2vw, 1.7rem); }
+
+/* ---- lighter, airier layer ---- */
+:root {
+  --body: #3b4a63;
+  --line: #f0eae0;
+  --mist-a: rgba(158, 166, 232, 0.30);
+  --mist-b: rgba(206, 184, 238, 0.28);
+  --mist-c: rgba(176, 200, 240, 0.26);
+}
+body { color: var(--body); overflow-x: clip; }
+h1, h2, h3, h4, .mark, .lead, .fun-intro, .w-title, .when time, .statement { color: var(--ink); }
+
+/* soft colour haze behind the hero and the footer; the page itself stays white */
+.hero { position: relative; isolation: isolate; }
+.hero::before, .contact::before {
+  content: ""; position: absolute; z-index: -1; pointer-events: none;
+}
+.hero::before {
+  left: calc(50% - 50vw); right: calc(50% - 50vw); top: 0; bottom: -3rem;
+  background:
+    radial-gradient(36rem 26rem at 10% 6%, var(--mist-a), transparent 70%),
+    radial-gradient(34rem 30rem at 90% 22%, var(--mist-b), transparent 70%),
+    radial-gradient(30rem 20rem at 50% 100%, var(--mist-c), transparent 70%);
+}
+.contact { position: relative; isolation: isolate; }
+.contact::before {
+  inset: 0;
+  background:
+    radial-gradient(34rem 20rem at 15% 100%, var(--mist-a), transparent 70%),
+    radial-gradient(32rem 22rem at 90% 80%, var(--mist-b), transparent 70%);
+}
+
+/* lighter headings */
+h1, .hero h1 { font-weight: 500; }
+.head h2, .contact h2 { font-weight: 500; }
+.what h3, .locus h4, .proj-grid h4, .fun-copy h3, .editor h3, .sub-h, .w-title { font-weight: 400; }
+.paper h3 { font-weight: 500; }
+.mark { font-weight: 500; }
+.bar nav a, .chip { font-weight: 400; }
+.email { font-weight: 400; }
+.score strong { font-family: var(--head); font-size: 1rem; font-weight: 500; }
+
+/* softer surfaces */
+.bar { background: rgba(255, 255, 255, 0.82); border-bottom-color: #f3eee6; }
+.bar nav a.pill { background: var(--navy); }
+.section { border-top-color: var(--line); }
+.chip { border-color: #e8ddca; background: rgba(255, 255, 255, 0.8); }
+.chip:hover { border-color: var(--slate); }
+.fig img { border-radius: 12px; border-color: #ece7de; background: #fafbfd; box-shadow: 0 16px 32px -24px rgba(37, 52, 79, 0.5); }
+.locus { border-radius: 20px; background: linear-gradient(135deg, #eef3f8 0%, #f8f3ea 100%); }
+.locus .fig img { box-shadow: 0 16px 32px -20px rgba(37, 52, 79, 0.4); }
+.paper .btns a { border: 1px solid #c3cedb; color: var(--navy); font-size: 0.74rem; letter-spacing: 0.07em; padding: 0.38rem 1.05rem; background: rgba(255, 255, 255, 0.7); }
+.paper .btns a:hover { background: var(--navy); border-color: var(--navy); color: #fff; }
+.btns a { border-color: #e1d5c0; }
+.portrait { border-radius: 18px; box-shadow: 0 18px 36px -24px rgba(37, 52, 79, 0.55); border-color: #fff; }
+.polaroid { box-shadow: 0 18px 34px -22px rgba(37, 52, 79, 0.45); border-color: #f0eae0; }
+.score li { background: rgba(250, 245, 236, 0.8); border-color: #f0e6d4; }
+.editor { background: #fbf3f3; }
+.writing a:hover { background: #fbf7ef; }
+.facts { border-left-color: #eee6d9; }
+.paper .authors u { text-decoration-color: var(--tan); }
+.funding { color: var(--muted); font-size: 0.9rem; margin-top: 0.25rem; max-width: 38em; }
+.hero::before { -webkit-mask-image: linear-gradient(to bottom, #000 55%, transparent); mask-image: linear-gradient(to bottom, #000 55%, transparent); }
+.contact::before { -webkit-mask-image: linear-gradient(to top, #000 55%, transparent); mask-image: linear-gradient(to top, #000 55%, transparent); }
